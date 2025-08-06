@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: poppins, sans-serif;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4203a9, #90bafc);
+  color: #fff;
+  padding: 10px;
+}
+
+.container p{
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.calculator{
+  width: 100%;
+  max-width: 600px;
+  background: linear-gradient(135deg, #4203a9, #90bafc);
+  margin: 100px auto 0;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.calculator h1{
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.calculator h1 span{
+  color: #fff;
+  font-size: 30px;
+}
+
+.input-box{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-box input{
+  flex: 1;
+  margin-right: 10px;
+  padding: 14px 20px;
+  border: 0;
+  outline: 0;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.input-box button{
+  padding: 14px 20px;
+  border: 0;
+  outline: 0;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+
+
+.input-box button:hover{
+  background-color: #fff;
+  color: #4203a9;
+}
+
+.input-box input:focus{
+  border: 2px solid #fff;
+}
+
+.input-box button:focus{
+  border: 2px solid #fff;
+}
+
+.input-box input:hover{
+  border: 2px solid #fff;
+}
+
+.input-box button:hover{
+  border: 2px solid #fff;
+}
+
+#result{
+  font-size: 20px;
+  margin-top: 30px;
+}
+
+#result span{
+  color: #fff;
+  font-size: 30px;
+}
